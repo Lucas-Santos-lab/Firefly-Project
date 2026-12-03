@@ -93,7 +93,7 @@ Download links and installation notes: [`Firmware/readme.md`](Firmware/readme.md
 
 | Path | Contents |
 |---|---|
-| [`Docs/Repair instructions.docx`](Docs/Repair%20instructions.docx) | Repair manual: component checks, driver and firmware, configuration, calibration and flight test |
+| [`Docs/Repair instructions V1.pdf`](Docs/Repair%20instructions.docx) | Repair manual: component checks, driver and firmware, configuration, calibration and flight test |
 | [`Docs/Pictures/`](Docs/Pictures/) | Photos and videos of the process and the flight tests |
 | [`Docs/DIP/`](Docs/DIP/) | Course (DIP) documents: team formalization, pre-project, project draft, executive project and final report |
 | [`Hardware/BOM.xlsx`](Hardware/BOM.xlsx) | Bill of materials with estimated prices (USD/BRL) and actual costs |
